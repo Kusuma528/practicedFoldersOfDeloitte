@@ -1,0 +1,9 @@
+Promise.resolve(1).then((res)=>{console.log("resolved",res);});
+Promise.reject(1).then(
+    (res)=>{console.log("resolved",res);},
+    (err)=>{console.log("resolved",err);}
+);
+Promise.resolve(1).then(
+    (res)=>{console.log("resolved",res);},
+    (err)=>{console.log("resolved",err);}
+);

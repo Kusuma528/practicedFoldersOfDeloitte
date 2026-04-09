@@ -1,0 +1,56 @@
+.bigContainer{
+    background-color: bisque;
+    display: flex;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+.one{
+    color: black;
+    width: 100px;
+    height: 100px;
+    background-color: green;
+}
+.two{
+    
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    color: black;
+    flex-grow: -10;
+
+}
+.three{
+    
+    width: 100px;
+    height: 100px;
+    background-color:blue;
+    color: black;
+}
+.four{
+    
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    color: black;
+}
+#five{
+    
+    width: 100px;
+    height: 100px;
+    background-color: skyblue;
+    color: black;
+}
+.six{
+    
+    width: 100px;
+    height: 100px;
+    background-color:pink;
+    color: black;
+}

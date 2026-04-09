@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 200px 200px 200px;
+    row-gap: 1rem;
+    column-gap: 1rem;
+}
+.box{
+    color: pink;
+    width: 100px;
+    height: 100px;
+    background-color: black;
+  
+}
+.box2{
+    
+    background-color: bisque;
+    /* width: 100px;
+    height: 100px; */
+    grid-column:span 3;
+}
+.box1{
+    background-color: aquamarine;
+    grid-area: sidebar;
+}
+
+
+/* .box5{
+    background-color: plum;
+    grid-area: content;
+} */

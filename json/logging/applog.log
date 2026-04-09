@@ -1,0 +1,8 @@
+2026/03/16 16:49:30 main.go:38: this is logs 1
+2026/03/16 16:49:30 main.go:39: this is logs 2
+2026/03/16 16:49:30 main.go:40: this is logs 3
+2026/03/16 16:49:30 main.go:41: this is logs 4
+my app2026/03/16 16:51:11 main.go:39: this is logs 1
+my app2026/03/16 16:51:11 main.go:40: this is logs 2
+my app2026/03/16 16:51:11 main.go:41: this is logs 3
+my app2026/03/16 16:51:11 main.go:42: this is logs 4

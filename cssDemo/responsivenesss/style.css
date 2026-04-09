@@ -1,0 +1,25 @@
+.container {
+    width: 100%;
+    background-color: red;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    
+}
+
+div {
+    align-items: center;
+    justify-content: center;
+    width: 400px;
+    height: 400px;
+    background-color: orange;
+}
+
+
+@media (max-width: 786px) {
+    .container {
+        flex-direction: column; 
+    }
+
+   
+}
